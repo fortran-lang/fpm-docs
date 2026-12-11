@@ -2,11 +2,9 @@ name = "cross-platform"
 version = "1.0.0"
 
 [features]
-# Shared library settings (OS-specific)
+# Shared library settings (compiler-specific)
 shared.library.type = "shared"
-shared.linux.flags = "-fPIC"
-shared.macos.flags = "-fPIC"
-shared.windows.flags = "/LD"
+shared.gfortran.flags = "-fPIC"
 
 # Platform-specific preprocessor defines
 platform.linux.preprocess.cpp.macros = ["LINUX", "UNIX"]

@@ -255,6 +255,9 @@ This allows a single package to provide both shared and static library variants,
 * **`shared`**:
   Each package is compiled into its own shared/dynamic library (`.so`, `.dll`, or `.dylib`). These are linked dynamically, enabling reuse, faster incremental builds, and smaller binaries.
 
+The library type is chosen by the package being built and applies to every package in its dependency tree; the library type of a dependency is not used.
+To switch between library types, set *type* from a feature and select it with a profile, see [library configuration with features](features.md#library-configuration).
+
 ### 🛠️ Platform support
 
 * On **Windows** (including MinGW, MSVC, and Intel compilers), `fpm` also generates:
