@@ -137,14 +137,32 @@ See [Fortran features](manifest.md#fortran-features) in the manifest reference.
 
 ### Library configuration
 
+A feature can set the keys of the [library configuration](manifest.md#library-configuration).
+Each key it sets overrides the same key of the package's library, whether it comes from the `[library]` table or from the ``src`` or ``include`` folder that *fpm* finds on its own; the other keys keep their values.
+This lets a profile choose the library type:
+
 ```toml
 [features]
 shared-lib.library.type = "shared"
+shared-lib.gfortran.flags = "-fPIC"
+static-lib.library.type = "static"
 custom.library.source-dir = "lib"
 custom.library.include-dir = "inc"
+
+[profiles]
+shared-library = ["shared-lib"]
+static-library = ["static-lib"]
 ```
 
-See [library configuration](manifest.md#library-configuration).
+A custom profile such as *shared-library* does not add *fpm*'s default compiler flags, so the *shared-lib* feature adds `-fPIC` for gfortran.
+
+The library type is chosen by the package being built and applies to its whole dependency tree: the library type that a dependency sets, in its `[library]` table or in its features, is not used.
+Only one active feature may set library keys.
+
+:::{note}
+Setting library keys from a feature requires `fpm>=0.14.1`.
+Earlier versions stop with "library configuration can only be specified in one feature variant".
+:::
 
 ### Dependencies
 
