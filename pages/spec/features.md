@@ -196,6 +196,13 @@ extra-tests.test = [
 ]
 ```
 
+Like other tests, tests added by a feature are only compiled by `fpm test`, or by `fpm build` with `--tests`:
+
+```{code-block} text
+❯ fpm test --features extra-tests
+❯ fpm build --tests --features extra-tests
+```
+
 ### Preprocessor configuration
 
 ```toml
