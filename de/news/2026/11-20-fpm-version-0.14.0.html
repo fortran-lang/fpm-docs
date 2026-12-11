@@ -1,0 +1,635 @@
+
+<!DOCTYPE html>
+
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fpm version 0.14.0 released &#8212; Fortran Package Manager</title>
+    
+  <link href="../../_static/css/theme.css" rel="stylesheet">
+  <link href="../../_static/css/index.ff1ffe594081f20da1ef19478df9384b.css" rel="stylesheet">
+
+    
+  <link rel="stylesheet"
+    href="../../_static/vendor/fontawesome/5.13.0/css/all.min.css">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../../_static/vendor/fontawesome/5.13.0/webfonts/fa-solid-900.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../../_static/vendor/fontawesome/5.13.0/webfonts/fa-brands-400.woff2">
+
+    
+      
+
+    
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-book-theme.css?digest=84ace793992934648b4de8eed757e5a2" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css" />
+    
+  <link rel="preload" as="script" href="../../_static/js/index.be7d3bbb2ef33a8344ce.js">
+
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/clipboard.min.js"></script>
+    <script src="../../_static/copybutton.js"></script>
+    <script src="../../_static/translations.js"></script>
+    <script src="../../_static/design-tabs.js"></script>
+    <script src="../../_static/sphinx-book-theme.9d8b4a8b9bb19db25eeaddc40d639ba2.js"></script>
+    <link rel="shortcut icon" href="../../_static/fpm-logo-mono.svg"/>
+    <link rel="index" title="Stichwortverzeichnis" href="../../genindex.html" />
+    <link rel="search" title="Suche" href="../../search.html" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="docsearch:language" content="de">
+    
+
+    <!-- Google Analytics -->
+      
+<style type="text/css">
+  ul.ablog-archive {
+    list-style: none;
+    overflow: auto;
+    margin-left: 0px;
+  }
+  ul.ablog-archive li {
+    float: left;
+    margin-right: 5px;
+    font-size: 80%;
+  }
+  ul.postlist a {
+    font-style: italic;
+  }
+  ul.postlist-style-disc {
+    list-style-type: disc;
+  }
+  ul.postlist-style-none {
+    list-style-type: none;
+  }
+  ul.postlist-style-circle {
+    list-style-type: circle;
+  }
+</style>
+
+  </head>
+  <body data-spy="scroll" data-target="#bd-toc-nav" data-offset="80">
+    
+    <div class="container-fluid" id="banner"></div>
+
+    
+
+    <div class="container-xl">
+      <div class="row">
+          
+<!-- Checkboxes to toggle the left sidebar -->
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle navigation sidebar">
+<label class="overlay" for="__navigation">
+    <div class="visually-hidden">Toggle navigation sidebar</div>
+</label>
+<div class="col-12 col-md-3 bd-sidebar site-navigation " id="site-navigation">
+    
+        <div class="navbar-brand-box">
+    <a class="navbar-brand text-wrap" href="../../index.html">
+      
+        <!-- `logo` is deprecated in Sphinx 4.0, so remove this when we stop supporting 3 -->
+        
+      
+      
+      <img src="../../_static/fpm-logo-color.svg" class="logo" alt="logo">
+      
+      
+      <h1 class="site-logo" id="site-title">Fortran Package Manager</h1>
+      
+    </a>
+</div>  
+<h2>
+   
+  20 November 2026 
+</h2>
+
+<ul>
+   
+<li id="author">
+  <span>Autor:</span
+  >
+   
+  <a href="../author/federico-perini.html">Federico Perini</a>,   
+  <a href="../author/sarthak-shreshtha.html">Sarthak Shreshtha</a>,   
+  <a href="../author/dan-bonachea.html">Dan Bonachea</a>,   
+  <a href="../author/shubham-bhardwaj.html">Shubham Bhardwaj</a>,   
+  <a href="../author/christopher-albert.html">Christopher Albert</a>,   
+  <a href="../author/shubham-padkonde.html">Shubham Padkonde</a>,   
+  <a href="../author/chaitanya-bhardwaj.html">Chaitanya Bhardwaj</a>,   
+  <a href="../author/jorge-luis-galvez-vallejo.html">Jorge Luis Gálvez Vallejo</a>,   
+  <a href="../author/shryukgrandhi.html">ShryukGrandhi</a>,   
+  <a href="../author/zainab-travadi.html">Zainab Travadi</a>,   
+  <a href="../author/alastair-mckinstry.html">Alastair McKinstry</a>,   
+  <a href="../author/ali.html">Ali</a>,   
+  <a href="../author/damian-rouson.html">Damian Rouson</a>,   
+  <a href="../author/yuki.html">Yuki</a>,   
+  <a href="../author/izaak-zaak-beekman.html">Izaak "Zaak" Beekman</a>  
+</li>
+   
+<li id="category">
+  <span>Kategorie:</span
+  >
+   
+  <a href="../category/release.html">release</a>  
+</li>
+  
+</ul>
+
+<h3>
+  <a href="../../news.html">Aktuelle Beiträge</a>
+</h3>
+<ul>
+   
+  <li>
+    <a href="02-17-fpm-version-0.13.0.html"
+      >17 February - Fpm version 0.13.0 released</a
+    >
+  </li>
+  
+  <li>
+    <a href="../2025/05-18-fpm-verion-0.12.0.html"
+      >18 May - Fpm version 0.12.0 released</a
+    >
+  </li>
+  
+  <li>
+    <a href="../2025/03-10-fpm-version-0.11.0.html"
+      >10 March - Fpm version 0.11.0 released</a
+    >
+  </li>
+  
+  <li>
+    <a href="../2024/01-08-fpm-version-0.10.0.html"
+      >08 January - Fpm version 0.10.0 released</a
+    >
+  </li>
+  
+  <li>
+    <a href="../2023/06-02-fpm-version-0.9.0.html"
+      >02 June - Fpm version 0.9.0 released</a
+    >
+  </li>
+  
+</ul>
+
+<h3>
+  <a href="../archive.html">Archiv</a>
+</h3>
+<ul>
+   
+  <li>
+    <a href="../2026.html">2026 (2)</a>
+  </li>
+    
+  <li>
+    <a href="../2025.html">2025 (2)</a>
+  </li>
+    
+  <li>
+    <a href="../2024.html">2024 (1)</a>
+  </li>
+    
+  <li>
+    <a href="../2023.html">2023 (4)</a>
+  </li>
+    
+  <li>
+    <a href="../2022.html">2022 (2)</a>
+  </li>
+    
+  <li>
+    <a href="../2021.html">2021 (1)</a>
+  </li>
+   
+</ul>
+
+</div>
+
+
+          
+
+
+          
+<!-- This is an invisible pixel that we watch to see if we've scrolled. -->
+<div class="sbt-scroll-pixel-helper"></div>
+<main class="col py-md-3 pl-md-4 bd-content overflow-auto" role="main">
+    
+    <div class="topbar container-xl fixed-top">
+    <div class="topbar-contents row">
+        <div class="col-12 col-md-3 bd-topbar-whitespace site-navigation show"></div>
+        <div class="col pl-md-4 topbar-main">
+            <div class="topbar-left">
+                
+                <label class="nav-toggle-button" for="__navigation">
+                    <div class="visually-hidden">Navigation umschalten</div>
+                    <i class="fas fa-bars"></i>
+                </label>
+                
+            </div>
+            
+            <!-- Source interaction buttons -->
+
+<div class="dropdown-buttons-trigger">
+    <button id="dropdown-buttons-trigger" class="btn btn-secondary topbarbtn"
+        aria-label="Connect with source repository"><i class="fab fa-github"></i></button>
+    <div class="dropdown-buttons sourcebuttons">
+        <a class="repository-button"
+            href="https://github.com/fortran-lang/fpm-docs"><button type="button" class="btn btn-secondary topbarbtn"
+                data-toggle="tooltip" data-placement="left" title="Quell-Repository"><i
+                    class="fab fa-github"></i>Repository</button></a>
+        
+        <a class="edit-button" href="https://github.com/fortran-lang/fpm-docs/edit/main/pages/news/2026/11-20-fpm-version-0.14.0.md"><button
+                type="button" class="btn btn-secondary topbarbtn" data-toggle="tooltip" data-placement="left"
+                title="Bearbeite diese Seite"><i class="fas fa-pencil-alt"></i>vorschlagen zu bearbeiten</button></a>
+    </div>
+</div>
+
+            <!-- Full screen (wrap in <a> to have style consistency -->
+
+<a class="full-screen-button"><button type="button" class="btn btn-secondary topbarbtn" data-toggle="tooltip"
+        data-placement="bottom" onclick="toggleFullScreen()" aria-label="Vollbildmodus"
+        title="Vollbildmodus"><i
+            class="fas fa-expand"></i></button></a>
+
+            <!-- Launch buttons -->
+
+        </div>
+
+        <!-- Table of contents -->
+        <div class="d-none d-md-block col-md-2 bd-toc show noprint">
+            
+            <div class="tocsection onthispage pt-5 pb-3">
+                <i class="fas fa-list"></i> Inhalt
+            </div>
+            <nav id="bd-toc-nav" aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#highlights">
+   Highlights
+  </a>
+  <ul class="nav section-nav flex-column">
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#parallel-builds-out-of-the-box">
+     ⚡ Parallel builds out of the box
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#incremental-builds-that-rebuild-what-changed">
+     🔁 Incremental builds that rebuild what changed
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#more-compilers">
+     🛠️ More compilers
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#release-binaries-for-more-platforms">
+     📦 Release binaries for more platforms
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#more-accurate-source-parsing">
+     🔍 More accurate source parsing
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#further-fixes-and-improvements">
+   Further fixes and improvements
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#changelog-selected">
+   Changelog (selected)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#new-contributors">
+   New contributors
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#acknowledgments">
+   Acknowledgments
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#feedback-and-discussion">
+   Feedback and discussion
+  </a>
+ </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+</div>
+    <div id="main-content" class="row">
+        <div class="col-12 col-md-9 pl-md-3 pr-md-0">
+            <!-- Table of contents that is only displayed when printing the page -->
+            <div id="jb-print-docs-body" class="onlyprint">
+                <h1>Fpm version 0.14.0 released</h1>
+                <!-- Table of contents -->
+                <div id="print-main-content">
+                    <div id="jb-print-toc">
+                        
+                        <div>
+                            <h2> Inhalt </h2>
+                        </div>
+                        <nav aria-label="Page">
+                            <ul class="visible nav section-nav flex-column">
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#highlights">
+   Highlights
+  </a>
+  <ul class="nav section-nav flex-column">
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#parallel-builds-out-of-the-box">
+     ⚡ Parallel builds out of the box
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#incremental-builds-that-rebuild-what-changed">
+     🔁 Incremental builds that rebuild what changed
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#more-compilers">
+     🛠️ More compilers
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#release-binaries-for-more-platforms">
+     📦 Release binaries for more platforms
+    </a>
+   </li>
+   <li class="toc-h3 nav-item toc-entry">
+    <a class="reference internal nav-link" href="#more-accurate-source-parsing">
+     🔍 More accurate source parsing
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#further-fixes-and-improvements">
+   Further fixes and improvements
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#changelog-selected">
+   Changelog (selected)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#new-contributors">
+   New contributors
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#acknowledgments">
+   Acknowledgments
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#feedback-and-discussion">
+   Feedback and discussion
+  </a>
+ </li>
+</ul>
+
+                        </nav>
+                    </div>
+                </div>
+            </div>
+            
+              <div>
+                 <div class="section" id="fpm-version-0-14-0-released">
+<h1>Fpm version 0.14.0 released<a class="headerlink" href="#fpm-version-0-14-0-released" title="Link zu dieser Überschrift">¶</a></h1>
+<p>The Fortran Package Manager (FPM) v0.14.0 is a release about <strong>faster and more reliable builds</strong>. The release binaries now build packages in parallel, with a new <code class="docutils literal notranslate"><span class="pre">--jobs</span></code> option to control how many targets build at once. Incremental builds now recompile everything a change affects. More compilers can build fpm itself and the packages it manages, and there are new release binaries for Linux ARM64 and self-contained ones for macOS.</p>
+<div class="section" id="highlights">
+<h2>Highlights<a class="headerlink" href="#highlights" title="Link zu dieser Überschrift">¶</a></h2>
+<div class="section" id="parallel-builds-out-of-the-box">
+<h3>⚡ Parallel builds out of the box<a class="headerlink" href="#parallel-builds-out-of-the-box" title="Link zu dieser Überschrift">¶</a></h3>
+<p>The fpm release binaries are now built with OpenMP, so fpm compiles, links and archives independent targets at the same time. <code class="docutils literal notranslate"><span class="pre">fpm</span> <span class="pre">--version</span></code> reports whether your fpm runs in parallel:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>❯ fpm --version
+Version:     0.14.0, alpha
+...
+Parallel:    OpenMP, 10 threads
+</pre></div>
+</div>
+<p>By default fpm uses <code class="docutils literal notranslate"><span class="pre">OMP_NUM_THREADS</span></code> if it is set, and all cores otherwise. The new <code class="docutils literal notranslate"><span class="pre">--jobs</span></code>/<code class="docutils literal notranslate"><span class="pre">-j</span></code> option of <code class="docutils literal notranslate"><span class="pre">build</span></code>, <code class="docutils literal notranslate"><span class="pre">run</span></code>, <code class="docutils literal notranslate"><span class="pre">test</span></code> and <code class="docutils literal notranslate"><span class="pre">install</span></code>, or the <code class="docutils literal notranslate"><span class="pre">FPM_JOBS</span></code> environment variable, sets the number of parallel jobs without changing <code class="docutils literal notranslate"><span class="pre">OMP_NUM_THREADS</span></code> for the programs fpm runs:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>❯ fpm build -j 4
+❯ fpm test -j 1      # one target at a time
+</pre></div>
+</div>
+<p>Compiler, linker and archiver commands now start directly through <code class="docutils literal notranslate"><span class="pre">posix_spawn</span></code> or <code class="docutils literal notranslate"><span class="pre">CreateProcess</span></code> instead of a shell, which makes running them from many threads safe, on macOS too. fpm processes that run at the same time on one package now wait for each other through a lock on the build directory instead of compiling the same files at once.</p>
+<p>To build fpm from source with OpenMP, use <code class="docutils literal notranslate"><span class="pre">fpm</span> <span class="pre">install</span> <span class="pre">--features</span> <span class="pre">openmp</span></code>. <code class="docutils literal notranslate"><span class="pre">install.sh</span></code> now does this by default, and takes <code class="docutils literal notranslate"><span class="pre">--no-openmp</span></code> to turn it off.</p>
+<ul class="simple">
+<li><p>ci: ship parallel (OpenMP-enabled) fpm release artifacts by <a class="reference external" href="https://github.com/zbeekman">&#64;zbeekman</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1281">#1281</a></p></li>
+<li><p>feat: add –jobs/-j to set the number of parallel build jobs by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1388">#1388</a></p></li>
+<li><p>feat: lock the build directory against concurrent fpm runs by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1390">#1390</a></p></li>
+<li><p>feat: exec Fortran compiles via argv (posix_spawn/CreateProcess) by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1299">#1299</a></p></li>
+<li><p>feat: run link and archive in parallel via argv spawn by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1300">#1300</a></p></li>
+<li><p>feat: exec C/C++ compiles via argv, close the shell-fork gap by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1301">#1301</a></p></li>
+<li><p>refactor: share argv command building and running across compile and link by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1371">#1371</a></p></li>
+<li><p>refactor: serialize shell commands inside run() by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1372">#1372</a></p></li>
+</ul>
+</div>
+<div class="section" id="incremental-builds-that-rebuild-what-changed">
+<h3>🔁 Incremental builds that rebuild what changed<a class="headerlink" href="#incremental-builds-that-rebuild-what-changed" title="Link zu dieser Überschrift">¶</a></h3>
+<p>fpm now recompiles every target that a change affects, including after a failed or interrupted build:</p>
+<ul class="simple">
+<li><p>targets whose dependencies were rebuilt since their own last build are rebuilt too, so apps and tests no longer keep old module code;</p></li>
+<li><p>a source is recompiled when a file it <code class="docutils literal notranslate"><span class="pre">include</span></code>s changes;</p></li>
+<li><p>static archives are rebuilt from scratch, so the object of a moved or renamed source no longer shadows the new one at link time;</p></li>
+<li><p>a cached dependency is resolved again when its local <code class="docutils literal notranslate"><span class="pre">path</span></code> changes.</p></li>
+<li><p>fix: rebuild targets whose dependencies changed since their last build by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1363">#1363</a></p></li>
+<li><p>fix: rebuild sources when their included files change by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1402">#1402</a></p></li>
+<li><p>fix: rebuild static archives from scratch by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1360">#1360</a></p></li>
+<li><p>fix: re-resolve a cached dependency when its local path changes by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1395">#1395</a></p></li>
+<li><p>fix(targets): per-profile build dirs for archive, shared, and exe targets by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1286">#1286</a></p></li>
+<li><p>fix feature caching in fpm by <a class="reference external" href="https://github.com/JorgeG94">&#64;JorgeG94</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1320">#1320</a></p></li>
+</ul>
+</div>
+<div class="section" id="more-compilers">
+<h3>🛠️ More compilers<a class="headerlink" href="#more-compilers" title="Link zu dieser Überschrift">¶</a></h3>
+<p>LLVM Flang and NAG can now build fpm itself and the packages it manages, and fpm builds packages with AOCC, whose <code class="docutils literal notranslate"><span class="pre">flang</span></code> is classic flang. A gfortran 15 and 16 miscompilation that hung fpm on Windows is avoided, and LFortran, amdflang and Intel on Windows get flag fixes.</p>
+<ul class="simple">
+<li><p>Fix: make an elemental subprogram impure so flang builds fpm by <a class="reference external" href="https://github.com/rouson">&#64;rouson</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1318">#1318</a></p></li>
+<li><p>fix: build fpm with nagfor, and build packages with it by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1397">#1397</a></p></li>
+<li><p>build(nag): rm headerpad flags for nagfor on macOS by <a class="reference external" href="https://github.com/rouson">&#64;rouson</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1312">#1312</a></p></li>
+<li><p>fix: build with AOCC, whose flang is classic flang by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1392">#1392</a></p></li>
+<li><p>fix: detect amdflang before flang and enable its OpenMP flag by <a class="reference external" href="https://github.com/ShryukGrandhi">&#64;ShryukGrandhi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1387">#1387</a></p></li>
+<li><p>fix: avoid class array allocations that gfortran 15+ leaves without a rank by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1352">#1352</a></p></li>
+<li><p>Fix: lfortran release flag and Windows ifx variant mapping by <a class="reference external" href="https://github.com/gha3mi">&#64;gha3mi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1249">#1249</a></p></li>
+<li><p>fix: lfortran uses ‚–shared‘ not ‚-shared‘ by <a class="reference external" href="https://github.com/amckinstry">&#64;amckinstry</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1280">#1280</a></p></li>
+<li><p>Keep Unix Intel debug flags off Windows by <a class="reference external" href="https://github.com/Sarthak-Shreshtha01">&#64;Sarthak-Shreshtha01</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1342">#1342</a></p></li>
+<li><p>fix(compiler): use /OUT: for a user-set lib archiver, set os_type first by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1389">#1389</a></p></li>
+</ul>
+</div>
+<div class="section" id="release-binaries-for-more-platforms">
+<h3>📦 Release binaries for more platforms<a class="headerlink" href="#release-binaries-for-more-platforms" title="Link zu dieser Überschrift">¶</a></h3>
+<p>The release now includes a static Linux ARM64 binary, so ARM64 runners and machines no longer need to build fpm from source. The macOS binaries link the GCC runtimes statically and run on any Mac, without Homebrew’s GCC. The single-file source <code class="docutils literal notranslate"><span class="pre">fpm.F90</span></code> and the source archive <code class="docutils literal notranslate"><span class="pre">fpm.zip</span></code> also come with <code class="docutils literal notranslate"><span class="pre">.sha256</span></code> checksums in the <code class="docutils literal notranslate"><span class="pre">current</span></code> pre-release.</p>
+<ul class="simple">
+<li><p>ci: ship a static Linux ARM64 release binary by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1400">#1400</a></p></li>
+<li><p>ci: link GCC runtimes statically into the macOS release artifacts by <a class="reference external" href="https://github.com/yuki-nishikawa">&#64;yuki-nishikawa</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1333">#1333</a></p></li>
+<li><p>ci: checksum fpm.F90 and fpm.zip in the current prerelease by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1401">#1401</a></p></li>
+</ul>
+</div>
+<div class="section" id="more-accurate-source-parsing">
+<h3>🔍 More accurate source parsing<a class="headerlink" href="#more-accurate-source-parsing" title="Link zu dieser Überschrift">¶</a></h3>
+<p>fpm reads the module dependencies of more sources correctly:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">use</span></code> statements followed directly by a comment;</p></li>
+<li><p>module names that contain an intrinsic module name;</p></li>
+<li><p>indented <code class="docutils literal notranslate"><span class="pre">#if</span> <span class="pre">defined()</span></code> and <code class="docutils literal notranslate"><span class="pre">#elif</span></code> blocks;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">procedure::name</span></code>;</p></li>
+<li><p>include directories with spaces in their names.</p></li>
+<li><p>Fix parsing of USE statements with inline comments without whitespace by <a class="reference external" href="https://github.com/ZainabTravadi">&#64;ZainabTravadi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1272">#1272</a></p></li>
+<li><p>Fix false intrinsic module detection for substring matches in USE parsing by <a class="reference external" href="https://github.com/ZainabTravadi">&#64;ZainabTravadi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1274">#1274</a></p></li>
+<li><p>fix(source-parsing): correct macro extraction for indented #if defined() by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1284">#1284</a></p></li>
+<li><p>fix: restore parser active state after #elif conditional blocks by <a class="reference external" href="https://github.com/chaitanya-bhardwaj">&#64;chaitanya-bhardwaj</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1340">#1340</a></p></li>
+<li><p>fix: do not read <code class="docutils literal notranslate"><span class="pre">module</span> <span class="pre">procedure::name</span></code> as a module statement by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1358">#1358</a></p></li>
+<li><p>fix: preserve include directories containing spaces by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1339">#1339</a></p></li>
+</ul>
+</div>
+</div>
+<div class="section" id="further-fixes-and-improvements">
+<h2>Further fixes and improvements<a class="headerlink" href="#further-fixes-and-improvements" title="Link zu dieser Überschrift">¶</a></h2>
+<ul class="simple">
+<li><p>Reject positional arguments in subcommands that take none by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1364">#1364</a></p></li>
+<li><p>Better error message from <code class="docutils literal notranslate"><span class="pre">fpm</span> <span class="pre">run</span></code> by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1303">#1303</a></p></li>
+<li><p>Keep <code class="docutils literal notranslate"><span class="pre">--verbose</span></code> commands on one line with any compiler by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1406">#1406</a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fpm</span> <span class="pre">clean</span></code> uses <code class="docutils literal notranslate"><span class="pre">--build-dir</span></code> and <code class="docutils literal notranslate"><span class="pre">FPM_BUILD_DIR</span></code> by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1410">#1410</a></p></li>
+<li><p>Stop without the runtime’s stop code or IEEE exception notes by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1412">#1412</a></p></li>
+<li><p>Declare <code class="docutils literal notranslate"><span class="pre">--config-file</span></code> for <code class="docutils literal notranslate"><span class="pre">fpm</span> <span class="pre">export</span></code> by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1414">#1414</a></p></li>
+<li><p>Keep absolute local dependency paths absolute by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1362">#1362</a></p></li>
+<li><p>Keep quotes inside flags when compiling without a shell by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1391">#1391</a></p></li>
+<li><p>Allow fetch-only updates for test-only packages by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1330">#1330</a></p></li>
+<li><p>Fix a Windows crash: libgfortran restores a freed locale string on MinGW by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1377">#1377</a></p></li>
+<li><p>Bump jonquil and read TOML without toml-f re-opening units by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1374">#1374</a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">delete_file</span></code> deletes through C <code class="docutils literal notranslate"><span class="pre">remove()</span></code> by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1379">#1379</a></p></li>
+<li><p>Lock deferred-length string results on the parallel build path by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1381">#1381</a></p></li>
+<li><p>Serialize the <code class="docutils literal notranslate"><span class="pre">mkdir</span></code> shell fork on the <code class="docutils literal notranslate"><span class="pre">run_command</span></code> lock by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1298">#1298</a></p></li>
+<li><p>Use native directory checks on Unix by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1291">#1291</a></p></li>
+<li><p>Create Unix directories without a shell by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1396">#1396</a></p></li>
+<li><p>Make manifest config allocatables polymorphic to cut the compile time of fpm by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1345">#1345</a></p></li>
+<li><p>Fix glob backtracking over repeated characters by <a class="reference external" href="https://github.com/Shubham-Padkonde">&#64;Shubham-Padkonde</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1326">#1326</a></p></li>
+<li><p>Only strip the last suffix in <code class="docutils literal notranslate"><span class="pre">basename(suffix=.false.)</span></code> by <a class="reference external" href="https://github.com/Shubham-Padkonde">&#64;Shubham-Padkonde</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1327">#1327</a></p></li>
+<li><p>Initialize the return code in <code class="docutils literal notranslate"><span class="pre">delete_env</span></code> by <a class="reference external" href="https://github.com/Shubham-Padkonde">&#64;Shubham-Padkonde</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1325">#1325</a></p></li>
+<li><p>Build the generated package in <code class="docutils literal notranslate"><span class="pre">new-test</span></code> by <a class="reference external" href="https://github.com/chaitanya-bhardwaj">&#64;chaitanya-bhardwaj</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1351">#1351</a></p></li>
+<li><p>Allow the LFortran unknown warning flag in tests by <a class="reference external" href="https://github.com/shubhambhar007">&#64;shubhambhar007</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1376">#1376</a></p></li>
+<li><p>Correct the pack source for <code class="docutils literal notranslate"><span class="pre">book2</span></code> filtering in <code class="docutils literal notranslate"><span class="pre">help_test</span></code> by <a class="reference external" href="https://github.com/ZainabTravadi">&#64;ZainabTravadi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1270">#1270</a></p></li>
+</ul>
+</div>
+<div class="section" id="changelog-selected">
+<h2>Changelog (selected)<a class="headerlink" href="#changelog-selected" title="Link zu dieser Überschrift">¶</a></h2>
+<ul class="simple">
+<li><p>ci: ship parallel (OpenMP-enabled) fpm release artifacts by <a class="reference external" href="https://github.com/zbeekman">&#64;zbeekman</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1281">#1281</a></p></li>
+<li><p>feat: add –jobs/-j to set the number of parallel build jobs by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1388">#1388</a></p></li>
+<li><p>feat: lock the build directory against concurrent fpm runs by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1390">#1390</a></p></li>
+<li><p>feat: exec Fortran compiles via argv (posix_spawn/CreateProcess) by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1299">#1299</a></p></li>
+<li><p>feat: run link and archive in parallel via argv spawn by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1300">#1300</a></p></li>
+<li><p>feat: exec C/C++ compiles via argv, close the shell-fork gap by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1301">#1301</a></p></li>
+<li><p>fix: rebuild targets whose dependencies changed since their last build by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1363">#1363</a></p></li>
+<li><p>fix: rebuild sources when their included files change by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1402">#1402</a></p></li>
+<li><p>fix: rebuild static archives from scratch by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1360">#1360</a></p></li>
+<li><p>fix: re-resolve a cached dependency when its local path changes by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1395">#1395</a></p></li>
+<li><p>Fix: make an elemental subprogram impure so flang builds fpm by <a class="reference external" href="https://github.com/rouson">&#64;rouson</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1318">#1318</a></p></li>
+<li><p>fix: build fpm with nagfor, and build packages with it by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1397">#1397</a></p></li>
+<li><p>fix: build with AOCC, whose flang is classic flang by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1392">#1392</a></p></li>
+<li><p>fix: detect amdflang before flang and enable its OpenMP flag by <a class="reference external" href="https://github.com/ShryukGrandhi">&#64;ShryukGrandhi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1387">#1387</a></p></li>
+<li><p>fix: avoid class array allocations that gfortran 15+ leaves without a rank by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1352">#1352</a></p></li>
+<li><p>ci: ship a static Linux ARM64 release binary by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1400">#1400</a></p></li>
+<li><p>ci: link GCC runtimes statically into the macOS release artifacts by <a class="reference external" href="https://github.com/yuki-nishikawa">&#64;yuki-nishikawa</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1333">#1333</a></p></li>
+<li><p>Fix parsing of USE statements with inline comments without whitespace by <a class="reference external" href="https://github.com/ZainabTravadi">&#64;ZainabTravadi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1272">#1272</a></p></li>
+<li><p>Fix false intrinsic module detection for substring matches in USE parsing by <a class="reference external" href="https://github.com/ZainabTravadi">&#64;ZainabTravadi</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1274">#1274</a></p></li>
+<li><p>fix(source-parsing): correct macro extraction for indented #if defined() by <a class="reference external" href="https://github.com/krystophny">&#64;krystophny</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1284">#1284</a></p></li>
+<li><p>fix: restore parser active state after #elif conditional blocks by <a class="reference external" href="https://github.com/chaitanya-bhardwaj">&#64;chaitanya-bhardwaj</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1340">#1340</a></p></li>
+<li><p>fix: reject positional arguments in subcommands that take none by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1364">#1364</a></p></li>
+<li><p>fix: stop without the runtime’s stop code or IEEE exception notes by <a class="reference external" href="https://github.com/perazz">&#64;perazz</a> in <a class="reference external" href="https://github.com/fortran-lang/fpm/pull/1412">#1412</a></p></li>
+</ul>
+<p><strong>Full changelog</strong>: <a class="reference external" href="https://github.com/fortran-lang/fpm/compare/v0.13.0...v0.14.0">GitHub comparison view</a></p>
+</div>
+<div class="section" id="new-contributors">
+<h2>New contributors<a class="headerlink" href="#new-contributors" title="Link zu dieser Überschrift">¶</a></h2>
+<p>We welcome the following new contributors:</p>
+<ul class="simple">
+<li><p><a class="reference external" href="https://github.com/gha3mi">&#64;gha3mi</a> (Ali), who fixed the LFortran release flag and the Windows ifx variant mapping.</p></li>
+<li><p><a class="reference external" href="https://github.com/ZainabTravadi">&#64;ZainabTravadi</a> (Zainab Travadi), who fixed the parsing of <code class="docutils literal notranslate"><span class="pre">use</span></code> statements with inline comments and a false intrinsic module match.</p></li>
+<li><p><a class="reference external" href="https://github.com/zbeekman">&#64;zbeekman</a> (Izaak „Zaak“ Beekman), who made the release binaries parallel with OpenMP.</p></li>
+<li><p><a class="reference external" href="https://github.com/amckinstry">&#64;amckinstry</a> (Alastair McKinstry), who fixed the LFortran shared library flag.</p></li>
+<li><p><a class="reference external" href="https://github.com/bonachea">&#64;bonachea</a> (Dan Bonachea), who retired the macos-14 and gcc 11 CI build.</p></li>
+<li><p><a class="reference external" href="https://github.com/Shubham-Padkonde">&#64;Shubham-Padkonde</a> (Shubham Padkonde), who fixed glob backtracking, <code class="docutils literal notranslate"><span class="pre">basename</span></code> and an uninitialized return code.</p></li>
+<li><p><a class="reference external" href="https://github.com/chaitanya-bhardwaj">&#64;chaitanya-bhardwaj</a> (Chaitanya Bhardwaj), who fixed the parser state after <code class="docutils literal notranslate"><span class="pre">#elif</span></code> blocks and extended the <code class="docutils literal notranslate"><span class="pre">new</span></code> test.</p></li>
+<li><p><a class="reference external" href="https://github.com/Sarthak-Shreshtha01">&#64;Sarthak-Shreshtha01</a> (Sarthak Shreshtha), who kept the Unix Intel debug flags off Windows.</p></li>
+<li><p><a class="reference external" href="https://github.com/yuki-nishikawa">&#64;yuki-nishikawa</a> (Yuki), who made the macOS release binaries self-contained.</p></li>
+<li><p><a class="reference external" href="https://github.com/ShryukGrandhi">&#64;ShryukGrandhi</a>, who fixed the detection of amdflang and its OpenMP flag.</p></li>
+<li><p><a class="reference external" href="https://github.com/shubhambhar007">&#64;shubhambhar007</a> (Shubham Bhardwaj), who fixed an LFortran test.</p></li>
+</ul>
+</div>
+<div class="section" id="acknowledgments">
+<h2>Acknowledgments<a class="headerlink" href="#acknowledgments" title="Link zu dieser Überschrift">¶</a></h2>
+<p>This release was supported by <a class="reference external" href="https://www.lbl.gov">Lawrence Berkeley National Laboratory</a> through <a class="reference external" href="https://github.com/rouson">Damian Rouson</a>. Thanks to <a class="reference external" href="https://github.com/bonachea">Dan Bonachea</a>, who reported many of the issues this release fixes, from LLVM Flang builds to version reporting, reviewed pull requests, and tested the release candidate with gfortran and LLVM Flang. Thanks also to <a class="reference external" href="https://nag.com">nAG</a> for providing a temporary license of <code class="docutils literal notranslate"><span class="pre">nagfor</span></code>.</p>
+</div>
+<div class="section" id="feedback-and-discussion">
+<h2>Feedback and discussion<a class="headerlink" href="#feedback-and-discussion" title="Link zu dieser Überschrift">¶</a></h2>
+<p>Join the conversation and share your feedback on the <a class="reference external" href="https://fortran-lang.discourse.group/t/fpm-version-0-14-0-released">Fortran Discourse thread</a>.</p>
+</div>
+</div>
+
+<div class="section">
+    
+
+<div class="section">
+  <span style="float: left">
+     Zurück:
+    
+    <a href="02-17-fpm-version-0.13.0.html">
+       Fpm version 0.13.0 released
+    </a>
+    
+  </span>
+  <span>&nbsp;</span>
+  <span style="float: right">
+    
+  </span>
+</div>
+  
+</div>
+
+              </div>
+              
+            
+                <!-- Previous / next buttons -->
+<div class='prev-next-area'>
+</div>
+            
+        </div>
+    </div>
+    <footer class="footer">
+  <p>
+    
+      Durch fpm contributors<br/>
+    
+        &copy; Urheberrechte © 2021 Fortran programming language community.<br/>
+  </p>
+</footer>
+</main>
+
+
+      </div>
+    </div>
+  
+  <script src="../../_static/js/index.be7d3bbb2ef33a8344ce.js"></script>
+
+  </body>
+</html>
