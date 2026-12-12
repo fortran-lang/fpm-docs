@@ -693,6 +693,50 @@ The module directory path is relative to the installation prefix. For example, w
 
 If *module-dir* is not specified, module files are installed to the default `include/` directory alongside any header files, maintaining backward compatibility.
 
+### Data files
+
+:::{note}
+Available since fpm v0.15.0
+:::
+
+Some packages need files at run time that are not built from source, such as tables, configuration templates or test inputs.
+List them in the *data* entry to have `fpm install` copy them:
+
+```toml
+[install]
+data = ["share", "README.md"]
+```
+
+Each entry is a path relative to the package root and names either a file or a directory.
+A directory is copied with all the files inside it, keeping its layout.
+A single entry can also be given as a string, `data = "README.md"`.
+
+Data files are installed to `<prefix>/share/<package-name>/`, keeping each entry's path.
+For a package called `demo` installed with `--prefix /usr/local`, the example above gives:
+
+```text
+/usr/local/
+├── bin/
+└── share/
+    └── demo/
+        ├── README.md
+        └── share/
+            └── ...      # Contents of the share directory
+```
+
+The `share` part can be changed with the `--datadir` option of `fpm install`:
+
+```text
+fpm install --prefix /usr/local --datadir data
+```
+
+installs the same files to `/usr/local/data/demo/`.
+
+Entries must be paths inside the package: absolute paths and paths that leave the package root with `..` are rejected.
+Glob patterns are not supported, and only the data of the package being installed is copied, not the data of its dependencies.
+The entries are checked when `fpm install` runs, so a missing file stops the installation with an error naming the entry, while `fpm build` is not affected.
+`fpm install --list` shows the data entries next to the installable targets.
+
 ## Preprocessor configuration
 
 Under the *preprocess* section, you can specify one or more preprocessor to use in an fpm project.
