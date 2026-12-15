@@ -7,7 +7,7 @@ The `fpm clean` command allows you to remove build artifacts to free up disk spa
 By default, `fpm clean` prompts for confirmation before deleting directories in the `build/` folder while preserving dependencies. The command supports several modes of operation:
 
 - **Interactive cleaning** (default): Prompts for confirmation
-- **Automatic cleaning**: Skip prompts with `--skip` or `--all`  
+- **Automatic cleaning**: Skip prompts with `--skip`, `--all`, or `-y`/`--yes`  
 - **Selective cleaning** *(fpm v0.13.0+)*: Target specific executable types
 - **Registry cache cleaning**: Remove cached registry data
 
