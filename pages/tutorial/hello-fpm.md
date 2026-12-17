@@ -9,6 +9,10 @@ To start a new project with fpm use the *fpm new* command
 ❯ fpm new first_steps
 ```
 
+:::{tip}
+To use fpm on code you already have, see [](../how-to/existing-project).
+:::
+
 By default fpm creates a git repository with a dummy project in the fpm standard layout
 
 ```{code-block} none
