@@ -1,5 +1,6 @@
 # Github action to cleanup a PR preview
-# Runs when a pull request is merged or comment contains '#delete_preview'
+# Runs when a comment contains '#delete-preview'.
+# No merge trigger: the deploy from main already removes every preview.
 #
 
 name: PR Preview Cleanup
@@ -8,11 +9,6 @@ on:
   issue_comment:
     types: [created]
 
-  # Not pull_request: its token is read-only for PRs from forks. No PR code is checked out here.
-  pull_request_target:
-    types:
-      - closed
-
 permissions:
   contents: write
   pull-requests: write
@@ -20,11 +16,10 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    if: github.event.pull_request.merged == true || contains(github.event.comment.body, '#delete-preview')
+    if: contains(github.event.comment.body, '#delete-preview')
 
     env:
-      # issue.number is only set for comments, pull_request.number only for merges
-      PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number }}
+      PR_NUMBER: ${{ github.event.issue.number }}
 
     steps:
       # Checkout existing gh-pages branch into PUBLISH_DIR
