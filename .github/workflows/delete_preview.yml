@@ -8,14 +8,23 @@ on:
   issue_comment:
     types: [created]
 
-  pull_request:
+  # Not pull_request: its token is read-only for PRs from forks. No PR code is checked out here.
+  pull_request_target:
     types:
       - closed
+
+permissions:
+  contents: write
+  pull-requests: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     if: github.event.pull_request.merged == true || contains(github.event.comment.body, '#delete-preview')
+
+    env:
+      # issue.number is only set for comments, pull_request.number only for merges
+      PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number }}
 
     steps:
       # Checkout existing gh-pages branch into PUBLISH_DIR
@@ -26,18 +35,20 @@ jobs:
 
       # Cleanup preview files
       - name: PR Cleanup
-        run: rm -rf pr/${{github.event.issue.number}}
+        run: rm -rf "pr/${PR_NUMBER:?}"
 
       - name: Commit and push to gh-pages
+        id: push
         uses: EndBug/add-and-commit@v9.1.4
         with:
-          message: "Sphinx build cleanup pr/${{github.event.issue.number}}"
+          message: "Sphinx build cleanup pr/${{ env.PR_NUMBER }}"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # Comment on pull request
       - name: Comment on pull request
+        if: steps.push.outputs.pushed == 'true'
         uses: peter-evans/create-or-update-comment@v4
         with:
-          issue-number: ${{github.event.issue.number}}
+          issue-number: ${{ env.PR_NUMBER }}
           body: The preview build for this PR has now been deleted.
